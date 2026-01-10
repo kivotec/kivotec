@@ -257,15 +257,15 @@ export function HeroSection() {
                 </div>
 
                 <div className="p-6 lg:p-7 space-y-6">
-                  <div className="grid grid-cols-3 gap-3 lg:gap-4">
+                  <div className="grid grid-cols-1 xs:grid-cols-2 md:grid-cols-3 gap-3 lg:gap-4">
                     {[
-                      { label: "Faturamento mensal", value: "R$ 124.5k", change: "+12%" },
-                      { label: "Clientes", value: "2.847", change: "+8%" },
-                      { label: "Conversão", value: "4.2%", change: "+2%" },
+                      { label: "Faturamento mensal", value: "R$ 124.5k", change: "+12%", fullWidth: true },
+                      { label: "Clientes", value: "2.847", change: "+8%", fullWidth: false },
+                      { label: "Conversão", value: "4.2%", change: "+2%", fullWidth: false },
                     ].map((stat, i) => (
                       <div
                         key={i}
-                        className="p-4 bg-muted/50 rounded-xl hover:bg-muted/70 transition-colors duration-300"
+                        className={`p-4 bg-muted/50 rounded-xl hover:bg-muted/70 transition-colors duration-300 ${stat.fullWidth ? "xs:col-span-2 md:col-span-1" : ""}`}
                       >
                         <p className="text-xs text-muted-foreground px-[11px] pl-0 pr-2.5">{stat.label}</p>
                         <p className="text-lg font-bold text-foreground mt-1">{stat.value}</p>
