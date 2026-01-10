@@ -267,7 +267,7 @@ export function HeroSection() {
                         key={i}
                         className="p-4 bg-muted/50 rounded-xl hover:bg-muted/70 transition-colors duration-300"
                       >
-                        <p className="text-xs text-muted-foreground">{stat.label}</p>
+                        <p className="text-xs text-muted-foreground px-[11px] pl-0 pr-2.5">{stat.label}</p>
                         <p className="text-lg font-bold text-foreground mt-1">{stat.value}</p>
                         <span className="text-xs text-secondary font-medium">{stat.change}</span>
                       </div>
