@@ -83,7 +83,7 @@ export function Header() {
             isMobileMenuOpen ? "max-h-96 opacity-100 mt-4" : "max-h-0 opacity-0",
           )}
         >
-          <div className="flex flex-col gap-4 py-4 border-t border-border">
+          <div className="flex flex-col gap-4 py-4 border-t border-border backdrop-blur-xl bg-card/95 rounded-2xl px-4 shadow-xl">
             {navItems.map((item) => (
               <Link
                 key={item.href}
