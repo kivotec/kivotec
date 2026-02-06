@@ -92,6 +92,7 @@ export function KivotecSymbol({ className, opacity = 0.05 }: { className?: strin
         height={400}
         className="object-contain w-full h-full"
         aria-hidden="true"
+        loading="eager"
       />
     </div>
   )
